@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>אורי קרול</title>
+  <style>
+    body {
+      background: #e6f6fb;
+      color: #1f2937;
+      font-family: "Segoe UI", Arial, sans-serif;
+      font-size: 1.1rem;
+      line-height: 1.6;
+      margin: 0;
+      padding: 1.5rem 1.25rem;
+    }
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    h1, h2 {
+      color: #0b3c5d;
+      line-height: 1.3;
+    }
+    h1 {
+      font-size: 2.2rem;
+      margin: 0 0 0.5rem;
+    }
+    h2 {
+      font-size: 1.4rem;
+      margin: 0.5rem 0 0.25rem;
+    }
+    .section-title {
+      font-size: 1.6rem;
+      margin: 1.5rem 0 0.75rem;
+    }
+    strong {
+      color: #0e8a96;
+    }
+    #greet-btn {
+      background: #0e8a96;
+      color: #ffffff;
+      border: none;
+      border-radius: 8px;
+      padding: 0.4rem 1rem;
+      font: inherit;
+      cursor: pointer;
+    }
+    #greeting {
+      color: #0b3c5d;
+      font-weight: bold;
+      margin-right: 0.5rem;
+    }
+    .top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 1.5rem;
+    }
+    .top img {
+      width: 180px;
+      max-width: 100%;
+      height: auto;
+      border-radius: 14px;
+      box-shadow: 0 4px 14px rgba(11, 60, 93, 0.18);
+    }
+    .about {
+      flex: 1;
+      min-width: 260px;
+    }
+    .about p {
+      margin: 0 0 0.5rem;
+    }
+    .about ul {
+      margin: 0;
+      padding-right: 1.5rem;
+    }
+    .techniques {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+    }
+    .techniques li {
+      background: #ffffff;
+      border-radius: 14px;
+      padding: 1rem 1.25rem;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    }
+    @media (max-width: 1000px) {
+      .techniques {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    @media (max-width: 640px) {
+      .techniques {
+        grid-template-columns: 1fr;
+      }
+      .top {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="top">
+      <img src="Uri.JPG" alt="תמונה של אורי קרול" width="180">
+      <div class="about">
+        <h1>אורי קרול</h1>
+        <p>
+          שלום, אני אורי, תלמיד בקורס הטמעת AI. בעמוד הזה אני משתף במה שמעניין אותי בשחיית חתירה למרחקים ארוכים.
+        </p>
+        <button type="button" id="greet-btn">אמור שלום</button>
+        <span id="greeting" aria-live="polite"></span>
+        <h2>תחביבים</h2>
+        <ul>
+          <li>שחייה למרחקים ארוכים</li>
+          <li>מוזיקה</li>
+        </ul>
+      </div>
+    </header>
+
+    <h2 class="section-title">מה מעניין אותי בשחיית חתירה</h2>
+    <ul class="techniques">
+      <li>
+        <strong>תפיסת המים <bdi dir="ltr" lang="en">(Catch)</bdi>:</strong>
+        הרגע שבו היד נכנסת למים ותופסת אותם, כדי שהחתירה תתחיל בצורה יעילה.
+      </li>
+      <li>
+        <strong>גריפה <bdi dir="ltr" lang="en">(Pull)</bdi>:</strong>
+        הדחיפה של המים מתחת לגוף, שמניעה את השחיין קדימה.
+      </li>
+      <li>
+        <strong>החזרת היד מעל המים <bdi dir="ltr" lang="en">(Recovery)</bdi>:</strong>
+        החזרת היד מעל פני המים לקראת התפיסה הבאה, בצורה רגועה וללא מאמץ מיותר.
+      </li>
+      <li>
+        <strong>שתי בעיטות <bdi dir="ltr" lang="en">(2-Beat Kick)</bdi>:</strong>
+        שתי בעיטות רגליים בכל מחזור של הידיים, שעוזרות לשמור על קצב ועל איזון.
+      </li>
+      <li>
+        <strong>סיבוב הגוף <bdi dir="ltr" lang="en">(Rotation)</bdi>:</strong>
+        תנועת הגוף סביב ציר האורך שלו, שמאפשרת לחתור בכוח רב יותר ובלי להתעייף מהר.
+      </li>
+      <li>
+        <strong>נשימה <bdi dir="ltr" lang="en">(Breathing)</bdi>:</strong>
+        בחתירה נושפים כשהפנים במים ושואפים כשהראש מסתובב הצידה עם הגוף.
+      </li>
+      <li>
+        <strong>מנח הראש <bdi dir="ltr" lang="en">(Head Position)</bdi>:</strong>
+        מיקום הראש במים, שמשפיע על איזון הגוף ועל יעילות התנועה.
+      </li>
+    </ul>
+  </div>
+
+  <script>
+    document.getElementById('greet-btn').addEventListener('click', function () {
+      document.getElementById('greeting').textContent = 'שלום!';
+    });
+  </script>
+</body>
+</html>
